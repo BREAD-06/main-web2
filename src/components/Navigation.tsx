@@ -8,8 +8,7 @@ export function Navigation() {
   const navigate = useNavigate();
 
   const routes = [
-    { path: "/", label: "Evaluation", icon: BookOpen },
-    { path: "/learning", label: "Practice", icon: BarChart3 },
+    { path: "/", label: "Practice", icon: BarChart3 },
     { path: "/progress", label: "Progress", icon: TrendingUp },
   ];
 
