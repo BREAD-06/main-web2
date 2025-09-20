@@ -125,7 +125,8 @@ const Progress = () => {
   };
 
   return (
-    <div className="min-h-screen p-4">
+   <div className="min-h-screen p-4 pb-24">
+
       <div className="absolute top-4 right-4">
         <ThemeToggle />
       </div>
